@@ -152072,5 +152072,546 @@
                 }
             }
         ]
+    },
+    {
+        "date": "2026-12-31T05:47:27.629Z",
+        "allQuestionsCount": [
+            {
+                "difficulty": "All",
+                "count": 4157
+            },
+            {
+                "difficulty": "Easy",
+                "count": 983
+            },
+            {
+                "difficulty": "Medium",
+                "count": 2168
+            },
+            {
+                "difficulty": "Hard",
+                "count": 1006
+            }
+        ],
+        "profiles": [
+            {
+                "username": "00AMUL0g0q",
+                "submitCounts": {
+                    "All": 52,
+                    "Easy": 51,
+                    "Medium": 1,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 76.59,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Abhishek_231",
+                "submitCounts": {
+                    "All": 237,
+                    "Easy": 129,
+                    "Medium": 93,
+                    "Hard": 15
+                },
+                "beatsPercentage": {
+                    "Easy": 93.26,
+                    "Medium": 84.12,
+                    "Hard": 71.39
+                }
+            },
+            {
+                "username": "AbhyanshPathak",
+                "submitCounts": {
+                    "All": 70,
+                    "Easy": 31,
+                    "Medium": 37,
+                    "Hard": 2
+                },
+                "beatsPercentage": {
+                    "Easy": 63.5,
+                    "Medium": 68.16,
+                    "Hard": 20.05
+                }
+            },
+            {
+                "username": "adarshpandit123",
+                "submitCounts": {
+                    "All": 39,
+                    "Easy": 20,
+                    "Medium": 17,
+                    "Hard": 2
+                },
+                "beatsPercentage": {
+                    "Easy": 50.67,
+                    "Medium": 51.62,
+                    "Hard": 20.05
+                }
+            },
+            {
+                "username": "Aditya_pandey827",
+                "submitCounts": {
+                    "All": 99,
+                    "Easy": 23,
+                    "Medium": 66,
+                    "Hard": 10
+                },
+                "beatsPercentage": {
+                    "Easy": 54.84,
+                    "Medium": 78.61,
+                    "Hard": 62.54
+                }
+            },
+            {
+                "username": "Amansinghyadav1234",
+                "submitCounts": {
+                    "All": 4,
+                    "Easy": 4,
+                    "Medium": 0,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "amithawa4u",
+                "submitCounts": {
+                    "All": 6,
+                    "Easy": 4,
+                    "Medium": 2,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Anuragjuyal",
+                "submitCounts": {
+                    "All": 184,
+                    "Easy": 125,
+                    "Medium": 50,
+                    "Hard": 9
+                },
+                "beatsPercentage": {
+                    "Easy": 92.88,
+                    "Medium": 73.75,
+                    "Hard": 59.94
+                }
+            },
+            {
+                "username": "aparnasingh25",
+                "submitCounts": {
+                    "All": 267,
+                    "Easy": 120,
+                    "Medium": 123,
+                    "Hard": 24
+                },
+                "beatsPercentage": {
+                    "Easy": 92.37,
+                    "Medium": 88.14,
+                    "Hard": 80.63
+                }
+            },
+            {
+                "username": "arunyadav708090",
+                "submitCounts": {
+                    "All": 0,
+                    "Easy": 0,
+                    "Medium": 0,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Aryan-0coder",
+                "submitCounts": {
+                    "All": 106,
+                    "Easy": 67,
+                    "Medium": 29,
+                    "Hard": 10
+                },
+                "beatsPercentage": {
+                    "Easy": 82.63,
+                    "Medium": 63.3,
+                    "Hard": 62.54
+                }
+            },
+            {
+                "username": "ashp18",
+                "submitCounts": {
+                    "All": 63,
+                    "Easy": 58,
+                    "Medium": 5,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 79.58,
+                    "Medium": 21.53,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Ashtha_Singh",
+                "submitCounts": {
+                    "All": 135,
+                    "Easy": 79,
+                    "Medium": 44,
+                    "Hard": 12
+                },
+                "beatsPercentage": {
+                    "Easy": 85.82,
+                    "Medium": 71.43,
+                    "Hard": 66.66
+                }
+            },
+            {
+                "username": "AyajKhan_",
+                "submitCounts": {
+                    "All": 127,
+                    "Easy": 64,
+                    "Medium": 59,
+                    "Hard": 4
+                },
+                "beatsPercentage": {
+                    "Easy": 81.68,
+                    "Medium": 76.66,
+                    "Hard": 39.66
+                }
+            },
+            {
+                "username": "Bhawana_Bora",
+                "submitCounts": {
+                    "All": 148,
+                    "Easy": 73,
+                    "Medium": 64,
+                    "Hard": 11
+                },
+                "beatsPercentage": {
+                    "Easy": 84.34,
+                    "Medium": 78.08,
+                    "Hard": 64.72
+                }
+            },
+            {
+                "username": "Bhumi_Srivastava10",
+                "submitCounts": {
+                    "All": 95,
+                    "Easy": 74,
+                    "Medium": 18,
+                    "Hard": 3
+                },
+                "beatsPercentage": {
+                    "Easy": 84.6,
+                    "Medium": 52.95,
+                    "Hard": 31.84
+                }
+            },
+            {
+                "username": "bPFcVvsHTR",
+                "submitCounts": {
+                    "All": 52,
+                    "Easy": 48,
+                    "Medium": 3,
+                    "Hard": 1
+                },
+                "beatsPercentage": {
+                    "Easy": 75.11,
+                    "Medium": 9.13,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "CFVUaJCVBh",
+                "submitCounts": {
+                    "All": 97,
+                    "Easy": 43,
+                    "Medium": 39,
+                    "Hard": 15
+                },
+                "beatsPercentage": {
+                    "Easy": 72.42,
+                    "Medium": 69.18,
+                    "Hard": 71.39
+                }
+            },
+            {
+                "username": "Coderuto",
+                "submitCounts": {
+                    "All": 7,
+                    "Easy": 4,
+                    "Medium": 2,
+                    "Hard": 1
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "d3T1OTthwT",
+                "submitCounts": {
+                    "All": 115,
+                    "Easy": 35,
+                    "Medium": 65,
+                    "Hard": 15
+                },
+                "beatsPercentage": {
+                    "Easy": 67.05,
+                    "Medium": 78.34,
+                    "Hard": 71.39
+                }
+            },
+            {
+                "username": "farman_code_",
+                "submitCounts": {
+                    "All": 601,
+                    "Easy": 164,
+                    "Medium": 334,
+                    "Hard": 103
+                },
+                "beatsPercentage": {
+                    "Easy": 95.76,
+                    "Medium": 97.47,
+                    "Hard": 97.22
+                }
+            },
+            {
+                "username": "Ishank_Yadav",
+                "submitCounts": {
+                    "All": 50,
+                    "Easy": 50,
+                    "Medium": 0,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 76.11,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "jatin3106",
+                "submitCounts": {
+                    "All": 60,
+                    "Easy": 23,
+                    "Medium": 32,
+                    "Hard": 5
+                },
+                "beatsPercentage": {
+                    "Easy": 54.84,
+                    "Medium": 65.3,
+                    "Hard": 45.59
+                }
+            },
+            {
+                "username": "lyshalisha",
+                "submitCounts": {
+                    "All": 0,
+                    "Easy": 0,
+                    "Medium": 0,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "MohdTahirKhan",
+                "submitCounts": {
+                    "All": 49,
+                    "Easy": 20,
+                    "Medium": 23,
+                    "Hard": 6
+                },
+                "beatsPercentage": {
+                    "Easy": 50.67,
+                    "Medium": 58.47,
+                    "Hard": 50.28
+                }
+            },
+            {
+                "username": "Naresh_Purohit",
+                "submitCounts": {
+                    "All": 119,
+                    "Easy": 95,
+                    "Medium": 22,
+                    "Hard": 2
+                },
+                "beatsPercentage": {
+                    "Easy": 88.98,
+                    "Medium": 57.48,
+                    "Hard": 20.05
+                }
+            },
+            {
+                "username": "NpEd9Scw3r",
+                "submitCounts": {
+                    "All": 56,
+                    "Easy": 24,
+                    "Medium": 27,
+                    "Hard": 5
+                },
+                "beatsPercentage": {
+                    "Easy": 56.08,
+                    "Medium": 61.83,
+                    "Hard": 45.59
+                }
+            },
+            {
+                "username": "preeti_singh129",
+                "submitCounts": {
+                    "All": 79,
+                    "Easy": 38,
+                    "Medium": 31,
+                    "Hard": 10
+                },
+                "beatsPercentage": {
+                    "Easy": 69.27,
+                    "Medium": 64.67,
+                    "Hard": 62.54
+                }
+            },
+            {
+                "username": "rishavkumar-096",
+                "submitCounts": {
+                    "All": 33,
+                    "Easy": 20,
+                    "Medium": 13,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 50.67,
+                    "Medium": 44.96,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "rishu07wani",
+                "submitCounts": {
+                    "All": 171,
+                    "Easy": 109,
+                    "Medium": 53,
+                    "Hard": 9
+                },
+                "beatsPercentage": {
+                    "Easy": 91.06,
+                    "Medium": 74.8,
+                    "Hard": 59.94
+                }
+            },
+            {
+                "username": "riteshh_prajapati",
+                "submitCounts": {
+                    "All": 241,
+                    "Easy": 106,
+                    "Medium": 115,
+                    "Hard": 20
+                },
+                "beatsPercentage": {
+                    "Easy": 90.66,
+                    "Medium": 87.22,
+                    "Hard": 77.32
+                }
+            },
+            {
+                "username": "saurabhyadav53",
+                "submitCounts": {
+                    "All": 370,
+                    "Easy": 262,
+                    "Medium": 98,
+                    "Hard": 10
+                },
+                "beatsPercentage": {
+                    "Easy": 98.7,
+                    "Medium": 84.92,
+                    "Hard": 62.54
+                }
+            },
+            {
+                "username": "Sharma_Manya20",
+                "submitCounts": {
+                    "All": 133,
+                    "Easy": 40,
+                    "Medium": 73,
+                    "Hard": 20
+                },
+                "beatsPercentage": {
+                    "Easy": 70.59,
+                    "Medium": 80.29,
+                    "Hard": 77.32
+                }
+            },
+            {
+                "username": "shiv_anshkushwaha",
+                "submitCounts": {
+                    "All": 22,
+                    "Easy": 20,
+                    "Medium": 2,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 50.67,
+                    "Medium": null,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Sonu_Chauhan_18",
+                "submitCounts": {
+                    "All": 65,
+                    "Easy": 34,
+                    "Medium": 31,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 66.27,
+                    "Medium": 64.67,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "sunny1236",
+                "submitCounts": {
+                    "All": 33,
+                    "Easy": 24,
+                    "Medium": 9,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": 56.08,
+                    "Medium": 36.15,
+                    "Hard": null
+                }
+            },
+            {
+                "username": "Surajchauhan08",
+                "submitCounts": {
+                    "All": 0,
+                    "Easy": 0,
+                    "Medium": 0,
+                    "Hard": 0
+                },
+                "beatsPercentage": {
+                    "Easy": null,
+                    "Medium": null,
+                    "Hard": null
+                }
+            }
+        ]
     }
 ]
